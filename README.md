@@ -1,16 +1,18 @@
-## Hi there 👋
+### KlausVorutsu
 
-<!--
-**KlausVorutsu/KlausVorutsu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> *Hi, I'm Klaus.*
 
-Here are some ideas to get you started:
+<p>
+  <img src="assets/VC4-1.jpg" width="49%">
+  <img src="assets/VC4-2.jpg" width="49%">
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> *Welcome to my collection:*
+>
+> *Glimpses of the worlds wandered; what I felt in those moments: **[Alushinyrra](https://klausvorutsu.github.io/alushinyrra/)***
+>
+> *Hope we will understand each other some day. And the life is succeeded into the distant future.*
+
+<p>
+  <img src="assets/IkarugaEnding.jpg" width="49%">
+</p>
